@@ -1,0 +1,58 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://atlantaplumbingconnect.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Water Heater Category -->
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Water Heater Services -->
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/water-heater-repair-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/electric-water-heater-repair-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/gas-water-heater-repair-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/tankless-water-heater-repair-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/water-heater-installation-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/tankless-water-heater-installation-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/water-heater-maintenance-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://atlantaplumbingconnect.com/water-heater/water-heater-replacement-atlanta-ga/</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
